@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.get_login_creds", "delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.trailguyproducts.garage",
+      "sha256_cert_fingerprints": [
+        "EE:C3:29:93:D0:0F:CE:FD:60:24:AB:D6:9E:36:3C:51:49:62:9D:34:E9:7E:E7:7D:62:50:58:9B:B4:0B:64:0C"
+      ]
+    }
+  }
+]
